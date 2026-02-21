@@ -1,0 +1,10 @@
+diffusers
+transformers
+accelerate
+safetensors
+torch
+torchvision
+numpy
+Pillow
+opencv-python
+peft

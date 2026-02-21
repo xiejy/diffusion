@@ -1,0 +1,31 @@
+# Output
+output/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.webp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Models (too large for git)
+models/
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
